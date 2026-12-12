@@ -10,7 +10,7 @@ A web remote for Amazon Fire TV / Fire Stick for when the physical remote goes m
 Works from any browser, on your computer or your phone. No ads, no subscription, no ADB,
 no developer mode: it talks to the same local pairing API the official Fire TV phone app uses.
 
-**Live page:** https://ejq17.github.io/firetv-remote/
+**Live page:** https://adarro.github.io/firetv-remote/
 
 ## How it works
 
@@ -26,7 +26,7 @@ The bridge uses only Python's standard library. Nothing to install.
 
 ## Setup (about two minutes)
 
-1. Download [`bridge.py`](https://raw.githubusercontent.com/ejq17/firetv-remote/main/bridge.py)
+1. Download [`bridge.py`](https://raw.githubusercontent.com/adarro/firetv-remote/main/bridge.py)
    (or clone this repo).
 2. In Terminal, run it:
 
@@ -35,7 +35,7 @@ The bridge uses only Python's standard library. Nothing to install.
    ```
 
    Leave that window open while you use the remote.
-3. Open https://ejq17.github.io/firetv-remote/ (or http://localhost:8765, which the bridge
+3. Open https://adarro.github.io/firetv-remote/ (or http://localhost:8765, which the bridge
    also serves and which works in every browser including Safari).
 4. Click **Find TVs** and pick your Fire TV, or type its IP address.
 5. Click **Pair with TV**. A 4-digit PIN appears on the TV screen. Type it in and click **Verify**.
