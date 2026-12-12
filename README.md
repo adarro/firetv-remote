@@ -1,5 +1,11 @@
 # Fire TV Remote (free, no app)
 
+This is a fork of the most excellent work from [ejq17](https://ejq17.github.io/firetv-remote/)
+
+My eventual intention is to reference or adapt it as needed to incorporate into Home Assistant and potentially other systems.
+
+My umbrella project is located at [GrimbleWyre](https://github.com/adarro/grimblewyre)
+
 A web remote for Amazon Fire TV / Fire Stick for when the physical remote goes missing.
 Works from any browser, on your computer or your phone. No ads, no subscription, no ADB,
 no developer mode: it talks to the same local pairing API the official Fire TV phone app uses.
